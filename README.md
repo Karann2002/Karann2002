@@ -1,130 +1,99 @@
-<!-- 🌟 Animated Gradient Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&text=Hello%2C%20I'm%20Karan%20Kushwah%20👋&fontSize=40&fontAlign=50&fontAlignY=35&color=gradient" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=auto&height=250&section=header&text=Karan%20Kushwah&fontSize=70&animation=fadeIn&fontAlignY=35" width="100%" />
 </p>
-
-<!-- ✨ Animated Typing Tagline -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=26&duration=2500&pause=700&center=true&vCenter=true&width=800&height=60&lines=Full+Stack+Developer+(MERN)+💻;Building+Scalable+Web+Applications+🚀;React+%7C+Node.js+%7C+MongoDB+⚡" alt="Typing SVG" />
-</p>
-
----
-
-## 👨‍💻 About Me
-
-📍 **Indore, Madhya Pradesh, India**  
-💻 **Full Stack Developer (MERN Stack)**  
-🎓 B.Tech in Information Technology (2021–2025)
-
-I am a passionate **Full Stack Developer** with hands-on experience in building **end-to-end web applications** using **MongoDB, Express.js, React.js, and Node.js**.  
-I enjoy working across the entire stack—from crafting responsive UIs to designing secure backend APIs.
-
-🚀 Currently working as a **MERN Stack Developer Intern**, where I:
-- Build RESTful APIs
-- Integrate frontend & backend
-- Implement authentication & role-based access
-- Create responsive UI using **React & Tailwind CSS**
-
----
-
-## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/karan-kushwah-6848b3250/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:karankush2312@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/Karann2002">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=70D7FF&center=true&vCenter=true&width=500&height=50&lines=Full+Stack+Engineer;MERN+Specialist+🚀;Building+Scalable+SaaS;Problem+Solver+💻" alt="Typing SVG" />
 </p>
-
----
-
-## 💼 Experience
-
-### 🟢 MERN Stack Developer Intern  
-**Grow Tech – Indore**  
-_Oct 2025 – Present_
-
-- Developing full-stack applications using **MERN stack**
-- Building and integrating **RESTful APIs**
-- Implementing authentication using **JWT**
-- Creating responsive UI with **React & Tailwind CSS**
-- Using **Git & GitHub** for version control
-
-### 🔵 Frontend Developer Intern  
-**DevQsoft Technology – Indore**  
-_Feb 2025 – Sept 2025_
-
-- Built **10+ reusable React components**
-- Integrated APIs using **Axios**
-- Implemented routing using **React Router**
-- Improved UI responsiveness and performance
-
----
-
-## 🧰 Tech Stack
-
-### 👨‍💻 Languages
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-</p>
-
-### 🌐 Frameworks & Libraries
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node-dot-js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-</p>
-
-### 🗄️ Databases & Tools
-<p>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-</p>
-
----
-
-## 🚀 Projects
-
-### 📸 SnapLink – Social Media Platform
-**Tech:** React · Node.js · MongoDB · Firebase · Tailwind CSS  
-
-- Authentication & user profiles
-- Posts, likes & follow system
-- Real-time features using Firebase
-- Responsive Instagram-style UI  
-
-🔗 Live Demo: https://instagram-clone-4hrf.onrender.com/
-
----
-
-### 🧑‍💼 CRM Management System
-**Tech:** React · Tailwind CSS · Firebase  
-
-- Role-based authentication (Admin / Employee)
-- Attendance & task management
-- Real-time data updates
-- Centralized admin dashboard
-
----
-
-## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Karann2002&show_icons=true&theme=tokyonight" height="160"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Karann2002&theme=tokyonight" height="160"/>
+  <a href="https://www.linkedin.com/in/karan-kushwah-6848b3250/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:karankush2312@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/Karann2002"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 ---
 
-## ⚡ Fun Fact
-> “I love turning ideas into real-world applications using code 🚀”
+## 💫 About Me
+
+<table align="center">
+  <tr>
+    <td width="50%" style="border: none;">
+      I am a high-energy <b>MERN Stack Developer</b> based in Indore, India 📍. I specialize in building robust digital experiences that bridge the gap between complex backend logic and intuitive frontend design.
+      <br/><br/>
+      🎓 <b>B.Tech IT (2021-2025)</b><br/>
+      ⚡ <b>Currently:</b> Engineering scalable solutions at Grow Tech.<br/>
+      🌱 <b>Focus:</b> Advanced React patterns & Cloud Architecture.
+    </td>
+    <td width="50%" style="border: none;">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Karann2002&layout=compact&theme=tokyonight&hide_border=true" width="100%" />
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🛠️ My Tech Universe
+
+### 🎨 Frontend & UI
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+
+### ⚙️ Backend & Database
+![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
+![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white)
+
+### 🔧 Tools & Workflow
+![Git](https://img.shields.io/badge/git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
+
+---
+
+## 💼 Professional Experience
+
+| Period | Role | Company |
+| :--- | :--- | :--- |
+| **Oct 2025 - Now** | **MERN Stack Intern** | **Grow Tech** (Indore) |
+| **Feb - Sep 2025** | **Frontend Intern** | **DevQsoft** (Indore) |
+
+> [!TIP]
+> **Key Achievement:** At DevQsoft, I reduced UI rendering time by 20% by implementing modular React components.
+
+---
+
+## 🚀 Featured Projects
+
+### 📸 SnapLink
+**Social Media Platform** | *React · Node · MongoDB · Firebase*
+- Built a full-featured Instagram clone with real-time notifications.
+- Integrated Firebase for lightning-fast image storage.
+- [**Live Demo 🔗**](https://instagram-clone-4hrf.onrender.com/)
+
+### 🧑‍💼 CRM Suite
+**Enterprise Management** | *React · Tailwind · Firebase*
+- Role-based dashboard (Admin/Staff).
+- Real-time task tracking and attendance logs.
+
+---
+
+## 📊 Performance Metrics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Karann2002&show_icons=true&theme=transparent&hide_border=true&title_color=70D7FF&icon_color=70D7FF&text_color=ffffff" height="180"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Karann2002&theme=transparent&hide_border=true&stroke=70D7FF&ring=70D7FF&fire=70D7FF&currStreakLabel=70D7FF" height="180"/>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Quote" />
+</p>
+
+<p align="center">
+  <b>Thanks for visiting!</b> Let's build something amazing together.
+</p>
